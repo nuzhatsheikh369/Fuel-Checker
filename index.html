@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuel Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Style -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="glass-card">
+        <div class="icon-box">⛽</div>
+        <h2>Fuel Tracker</h2>
+        <p>Calculate your vehicle's performance</p>
+
+        <div class="input-container">
+            <div class="input-field">
+                <label>Distance Covered</label>
+                <input type="number" id="distance" placeholder="Kilometers (km)">
+            </div>
+
+            <div class="input-field">
+                <label>Fuel Consumed</label>
+                <input type="number" id="fuel" placeholder="Liters (L)">
+            </div>
+        </div>
+
+        <button id="calcBtn" onclick="calculateMileage()">Check Efficiency</button>
+
+        <div id="result-box" class="result-card">
+            <span class="res-label">Your Average:</span>
+            <div class="res-value"><span id="average-val">0.0</span> <small>km/L</small></div>
+            <p id="status-msg"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
